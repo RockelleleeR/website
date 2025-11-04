@@ -1,0 +1,131 @@
+<!-- file: index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KK's Makeup</title>
+  <style>
+    body {
+      font-family: "Arial", sans-serif;
+      background-color: #fff0f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ff69b4;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background-color: #ffc0cb;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff1493;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .product {
+      background-color: white;
+      border: 2px solid #ffb6c1;
+      border-radius: 10px;
+      width: 200px;
+      margin: 15px;
+      text-align: center;
+      padding: 15px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .shape {
+      width: 100px;
+      height: 100px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+    }
+
+    .lipstick { background-color: #ff1493; }
+    .eyeshadow { background-color: #9370db; }
+    .foundation { background-color: #f5deb3; }
+    .blush { background-color: #ffb6c1; }
+    .mascara { background-color: #000; }
+
+    footer {
+      background-color: #ff69b4;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💄 KK's Makeup 💋</h1>
+    <p>Shine bright with every color!</p>
+  </header>
+
+  <nav>
+    <a href="#lipstick">Lipsticks</a>
+    <a href="#eyeshadow">Eyeshadows</a>
+    <a href="#foundation">Foundations</a>
+    <a href="#blush">Blushes</a>
+    <a href="#mascara">Mascaras</a>
+  </nav>
+
+  <div class="container">
+    <div class="product" id="lipstick">
+      <div class="shape lipstick"></div>
+      <h3>Lipstick</h3>
+      <p>Bright, bold, and beautiful shades for every mood!</p>
+    </div>
+
+    <div class="product" id="eyeshadow">
+      <div class="shape eyeshadow"></div>
+      <h3>Eyeshadow</h3>
+      <p>Color your eyes with magic and sparkle!</p>
+    </div>
+
+    <div class="product" id="foundation">
+      <div class="shape foundation"></div>
+      <h3>Foundation</h3>
+      <p>Perfect your look with smooth, glowing skin.</p>
+    </div>
+
+    <div class="product" id="blush">
+      <div class="shape blush"></div>
+      <h3>Blush</h3>
+      <p>Add a rosy glow to your cheeks!</p>
+    </div>
+
+    <div class="product" id="mascara">
+      <div class="shape mascara"></div>
+      <h3>Mascara</h3>
+      <p>Make your lashes long, dark, and lovely!</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2024 KK's Makeup | Be bold. Be beautiful. Be you!</p>
+  </footer>
+</body>
+</html>
